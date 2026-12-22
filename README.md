@@ -1,19 +1,19 @@
 # Meet Parekh · Data science & AI
 
-[**Visit my portfolio**](https://parekhmeet033.github.io/portfolio/) · [Résumé](https://parekhmeet033.github.io/portfolio/assets/Meet-Parekh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/meet-parekh-04817630b/)
+[**Visit my portfolio**](https://meet-parekh-portfolio.pages.dev/) · [Résumé](https://meet-parekh-portfolio.pages.dev/assets/Meet-Parekh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/meet-parekh-04817630b/)
 
 I build machine learning tools for problems in language, agriculture, and research. Each case study walks through an example and the decisions behind the implementation.
 
-[![Meet Parekh’s portfolio in daylight with the project carousel and lighting controls](preview.jpg)](https://parekhmeet033.github.io/portfolio/)
+[![Meet Parekh’s portfolio in daylight with the project carousel and lighting controls](preview.jpg)](https://meet-parekh-portfolio.pages.dev/)
 
 ## Case studies
 
 | Project | What you can explore |
 | --- | --- |
-| [ReviewLens](https://parekhmeet033.github.io/portfolio/#project/reviewlens) | How a sentiment classifier performed on 10,000 unseen movie reviews. |
-| [Crop Price Prediction](https://parekhmeet033.github.io/portfolio/#project/crop-prices) | How I compared four models and avoided using price information that would only be available after trading. |
-| [ContentNova](https://parekhmeet033.github.io/portfolio/#project/contentnova) | How writers can evaluate suggestions, keep a revision history, and schedule a post. |
-| [ResearchPilot](https://parekhmeet033.github.io/portfolio/#project/researchpilot) | How I’m connecting answers to passages from research papers. In development. |
+| [ReviewLens](https://meet-parekh-portfolio.pages.dev/#project/reviewlens) | How a sentiment classifier performed on 10,000 unseen movie reviews. |
+| [Crop Price Prediction](https://meet-parekh-portfolio.pages.dev/#project/crop-prices) | How I compared four models and avoided using price information that would only be available after trading. |
+| [ContentNova](https://meet-parekh-portfolio.pages.dev/#project/contentnova) | How writers can evaluate suggestions, keep a revision history, and schedule a post. |
+| [ResearchPilot](https://meet-parekh-portfolio.pages.dev/#project/researchpilot) | How I’m connecting answers to passages from research papers. In development. |
 
 ## Run locally
 

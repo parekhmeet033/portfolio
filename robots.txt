@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meet-parekh-portfolio.pages.dev/sitemap.xml
