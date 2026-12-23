@@ -61,7 +61,8 @@ async function check(browser, width, height) {
     }
     assert.equal(await page.locator('[data-scene][aria-pressed=true]').getAttribute('data-scene'), theme)
   }
-  assert.match(await page.locator('#local-clock').innerText(), /\d+:\d{2}/)
+  assert.equal(await page.locator('#local-clock, #footer-clock').count(), 0)
+  assert.equal((await page.locator('.local').innerText()).trim(), 'Ahmedabad, India')
   const sound = page.locator('#ambience')
   assert.equal(await sound.getAttribute('aria-pressed'), 'false')
   await sound.click()
@@ -124,12 +125,15 @@ async function check(browser, width, height) {
   const footer = page.locator('footer')
   await page.waitForFunction(() => document.querySelector('footer').getBoundingClientRect().top < innerHeight)
   for (const selector of [
-    'a[href="mailto:parekhmeet033@gmail.com"]', '.copy', 'a[href="https://github.com/parekhmeet033"]',
+    'a[href="mailto:parekhmeet033@gmail.com"]', '.copy',
+    'a[href="tel:+917201902719"]', 'a[href="https://wa.me/917201902719"]', 'a[href="sms:+917201902719"]',
+    'a[href="https://github.com/parekhmeet033"]',
     'a[href*="linkedin.com/in/meet-parekh-04817630b"]', 'a[href$=".pdf" i]',
   ]) {
     assert.ok(await footer.locator(selector).first().isVisible(), 'Missing footer control ' + selector)
   }
-  assert.equal(await footer.locator('#footer-clock').innerText(), await page.locator('#local-clock').innerText())
+  assert.equal((await footer.innerText()).includes('72019'), false)
+  assert.equal((await footer.locator('.office').innerText()).trim(), 'Ahmedabad, India')
   await footer.locator('.copy').click()
   await footer.locator('.copied').waitFor({ state: 'visible' })
   assert.match(await footer.locator('.copied').innerText(), /copied|selected/i)

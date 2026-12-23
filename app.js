@@ -84,15 +84,6 @@ if (!reducedMotion.matches && 'IntersectionObserver' in window) {
   })
 }
 
-const clocks = document.querySelectorAll('#local-clock, #footer-clock')
-const clock = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit', hour12: true })
-function localTime() {
-  const now = clock.format(new Date())
-  for (const time of clocks) time.textContent = now
-}
-localTime()
-setInterval(localTime, 15000)
-
 const logos = document.querySelector('.technologies')
 const duplicate = logos.cloneNode(true)
 duplicate.setAttribute('aria-hidden', 'true')

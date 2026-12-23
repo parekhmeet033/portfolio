@@ -195,8 +195,7 @@ nav a:is([aria-current],:hover)::after { transform: translateX(-50%) scaleX(1) }
 .avatar { border-radius: 50%; padding: 3px; border: 1px solid var(--line); background: #fff5; transition: transform .35s var(--ease) }
 .avatar:hover { transform: scale(1.06) }
 .avatar img { width: 54px; height: auto; border-radius: inherit; display: block }
-.local { font-size: 14px; font-weight: 500; margin-top: 4px; letter-spacing: -.015em; font-variant-numeric: tabular-nums }
-.local span { padding-inline: 2px }
+.local { font-size: 14px; font-weight: 500; margin-top: 4px; letter-spacing: -.015em }
 .availability {
   font-size: clamp(14px, 1.03vw, 18px);
   font-weight: 650;
@@ -515,8 +514,9 @@ footer::before {
 .contact-copy h2 { font-size: clamp(46px, 5.85vw, 105px); line-height: 1.13 }
 .contact-copy em { color: var(--highlight); white-space: nowrap }
 .contact-copy p { font-size: clamp(16px, 1.26vw, 22px); line-height: 1.6; max-width: 46ch; margin-top: 14px; letter-spacing: -.015em; text-wrap: pretty }
-.email-row, .email-row a, .contact-links a, .footer-bottom, .back, .office, .signature { display: flex; align-items: center }
-.email-row { position: relative; gap: 10px; margin-top: 28px }
+.email-row, .email-row a, .phone-actions, .phone-actions a, .contact-links a, .footer-bottom, .back, .office, .signature { display: flex; align-items: center }
+.direct-contact { position: relative; margin-top: 28px }
+.email-row { gap: 10px }
 .email-row a, .copy {
   height: 52px;
   border: 1px solid var(--rule);
@@ -526,7 +526,20 @@ footer::before {
 .email-row a:hover { background: #fffff6; transform: translateY(-2px) }
 .copy { width: 52px; flex: none }
 .copy:hover { background: #ffffff1f }
-.copied { position: absolute; top: calc(100% + 9px); left: 4px; font-size: 14px }
+.phone-actions { flex-wrap: wrap; gap: 12px 22px; margin-top: 16px; padding-left: 4px }
+.phone-actions a {
+  gap: 8px;
+  padding-block: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -.015em;
+  color: #ffffffeb;
+  white-space: nowrap;
+  transition: color .25s, transform .25s var(--ease);
+}
+.phone-actions a:hover { color: var(--highlight); transform: translateY(-2px) }
+.phone-actions .icon { width: 1.15em; height: 1.15em }
+.copied { position: absolute; top: calc(100% + 10px); left: 4px; font-size: 14px }
 .contact-links a {
   gap: 15px;
   padding-block: 19px;
@@ -544,7 +557,7 @@ footer::before {
 .signature, .back { flex: 1 }
 .signature { gap: .28em; white-space: nowrap }
 .signature svg { width: 46px; height: 28px; margin-right: 12px; --accent: var(--highlight) }
-.office { gap: 7px; color: #ffffffe0; font-variant-numeric: tabular-nums }
+.office { gap: 7px; color: #ffffffe0 }
 .back { justify-content: flex-end; gap: 10px }
 .back svg { box-sizing: content-box; padding: 9px; border-radius: 50%; border: 1px solid var(--rule); transform: rotate(180deg); transition: transform .3s var(--ease) }
 .back:hover svg { transform: translateY(-3px) rotate(180deg) }
@@ -556,10 +569,13 @@ footer::before {
   .office { flex-basis: 100%; order: 3 }
 }
 @media (max-width: 480px) {
-  .email-row { gap: 7px; margin-top: 22px }
+  .direct-contact { margin-top: 22px }
+  .email-row { gap: 7px }
   .email-row a, .copy { height: 44px }
   .email-row a { font-size: clamp(12px,3.75vw,16px); padding-inline: 13px; gap: 8px }
   .copy { width: 44px }
+  .phone-actions { gap: 10px 18px; margin-top: 12px }
+  .phone-actions a { font-size: 14px }
   .footer-bottom { gap: 9px }
   .signature svg { width: 35px; margin-right: 6px }
   .back { gap: 6px; white-space: nowrap }
