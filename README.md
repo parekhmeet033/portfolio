@@ -41,3 +41,9 @@ If a deployment fails verification, retain the previous successful deployment wh
 ## Credits
 
 DM Sans and Newsreader are bundled with their licenses in [assets/fonts](assets/fonts). Technology icons come from [Simple Icons](https://simpleicons.org/) under CC0. See the [artwork notes](artwork.md) for how the landscape and project covers were made.
+
+## Manual accessibility checks
+
+- Use only the keyboard to navigate the menu, filters, carousel, case studies, and contact links; check focus visibility and order.
+- At 200% browser zoom and a narrow viewport, check that content remains readable and controls usable.
+- Check reduced-motion and high-contrast settings, and review headings, links, and image descriptions with a screen reader.
