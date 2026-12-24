@@ -27,6 +27,17 @@ Open `index.html` directly, or use Node.js 20 or later and run `npm start` for a
 
 Run `npm ci` and `npm test` with Chrome installed. Set `CHROME_PATH` to the Chrome executable if it is outside the default Windows installation folder. The Playwright checks cover four viewport sizes, theme persistence, keyboard navigation, case study links, project filters and footer controls.
 
+## Publish an update to Cloudflare Pages
+
+The production portfolio uses a Cloudflare Pages direct-upload project. A GitHub commit by itself does not update the live site.
+
+1. Pull or download the intended revision and run the local preview and tests above.
+2. Prepare a clean upload folder containing `index.html`, `styles.css`, `app.js`, the complete `assets/` directory (including fonts, project images and résumé), `robots.txt`, `sitemap.xml` and `preview.jpg`. Keep `index.html` at the folder root. Do not upload `.git`, `node_modules`, test artifacts, credentials or local development files.
+3. In the existing `meet-parekh-portfolio` Cloudflare Pages project, create a production deployment using the complete static folder. Do not create a new project or change the existing public URL.
+4. After deployment succeeds, open the production site and verify the home page, each project link, the résumé PDF, contact actions, image loading, mobile layout and theme controls. Record the Git commit and Cloudflare deployment date so the deployed version can be compared with the source.
+
+If a deployment fails verification, retain the previous successful deployment while investigating. A README-only change does not require a website redeploy.
+
 ## Credits
 
 DM Sans and Newsreader are bundled with their licenses in [assets/fonts](assets/fonts). Technology icons come from [Simple Icons](https://simpleicons.org/) under CC0. See the [artwork notes](artwork.md) for how the landscape and project covers were made.
